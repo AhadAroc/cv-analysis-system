@@ -1,0 +1,6 @@
+@CvAnalysisApi_HostAddress = http://localhost:5153
+
+GET {{CvAnalysisApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
